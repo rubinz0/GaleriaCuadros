@@ -1,4 +1,4 @@
-import { trayectoria, obrasPremiadas, obrasExperimentales } from './data.js';
+import { trayectoria, obrasPremiadas, obrasExperimentales } from './data/dataInfo.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   

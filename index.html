@@ -13,6 +13,7 @@
     <nav class="nav-principal">
       <a href="index.html" class="activo">Galería</a>
       <a href="info.html">Autor</a>
+      <a href="exposiciones.html">Archivo y Prensa</a>
     </nav>
   </header>
 
@@ -24,16 +25,20 @@
       <option value="Óleo">Óleo</option>
       <option value="Acrílico">Acrílico</option>
       <option value="Acuarela">Acuarela</option>
+      <option value="Sanguinea">Sanguinea</option>
+      <option value="Puntillismo">Puntillismo</option>
     </select>
 
     <select id="filtro-genero">
       <option value="todos">Todos los géneros</option>
       <option value="Paisaje">Paisaje</option>
-      <option value="Abstracto">Abstracto</option>
       <option value="Bodegón">Bodegón</option>
       <option value="Retrato">Retrato</option>
+      <option value="Copia">Copia</option>
     </select>
   </section>
+
+  <p id="contador-cuadros" class="contador-cuadros"></p>
 
   <!-- Contenedor de las tarjetas -->
   <main id="galeria" class="galeria-grid"></main>
@@ -45,6 +50,6 @@
   </div>
 
   <!-- Type="module" para poder importar data.js -->
-  <script type="module" src="script.js"></script>
+  <script type="module" src="../script.js"></script>
 </body>
 </html>

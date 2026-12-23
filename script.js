@@ -1,14 +1,19 @@
 // Importamos los datos desde nuestro archivo data.js
-import { misCuadros } from './data.js';
+import { misCuadros } from './data/dataCuadros.js';
 
 const galeriaContenedor = document.getElementById('galeria');
 const inputBuscar = document.getElementById('buscar-titulo');
 const selectTecnica = document.getElementById('filtro-tecnica');
 const selectGenero = document.getElementById('filtro-genero');
-
+const contadorCuadros = document.getElementById('contador-cuadros');
 
 function cargarGaleria(cuadros) {
   galeriaContenedor.innerHTML = '';
+
+  const visibles = cuadros.length;
+  const total = misCuadros.length;
+  const palabra = visibles === 1 ? 'obra' : 'obras';
+  contadorCuadros.textContent = `Mostrando ${visibles} ${palabra} de ${total}`;
 
   if (cuadros.length === 0) {
     galeriaContenedor.innerHTML = '<p class="sin-resultados">No se encontraron obras con estos filtros.</p>';
@@ -40,7 +45,7 @@ function aplicarFiltros() {
   const cuadrosFiltrados = misCuadros.filter(cuadro => {
     
     const tituloReal = cuadro.titulo ? cuadro.titulo.toLowerCase() : "sin título";
-    const coincideTitulo = tituloReal.includes(textoBusqueda);
+    const coincideTitulo = tituloReal.includes(textoBusqueda.toLowerCase());
 
     const coincideTecnica = tecnicaSeleccionada === 'todas' || cuadro.tecnica === tecnicaSeleccionada;
 

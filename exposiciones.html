@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Archivo y Prensa | Museo Virtual</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <h1>Archivo y Prensa</h1>
+      <nav class="nav-principal">
+        <a href="index.html">Galería</a>
+        <a href="info.html">El Autor</a>
+        <a href="prensa.html" class="activo">Archivo y Prensa</a>
+      </nav>
+    </header>
+
+    <main class="contenedor-archivo">
+      <!-- SECCIÓN 1: DOSSIERS DE EXPOSICIONES -->
+      <section class="bloque-archivo">
+        <h2 class="titulo-archivo">Exposiciones Documentadas</h2>
+        <div id="exposiciones-contenedor">
+          <!-- JS inyectará cada exposición con sus fotos y artistas -->
+        </div>
+      </section>
+
+      <!-- SECCIÓN PROVISIONAL: borrar este <section> cuando las fotos estén ubicadas -->
+      <section class="bloque-archivo seccion-provisional">
+        <div class="cabecera-provisional">
+          <h2 class="titulo-archivo">El Autor en Exposiciones</h2>
+          <span class="etiqueta-provisional">Por clasificar</span>
+        </div>
+        <p class="subtitulo-seccion">
+          Fotografías de exposiciones. Haz clic en cualquiera para ampliarla.
+        </p>
+
+        <div class="grid-provisional">
+          <!-- Duplica un <figure> por cada foto -->
+          <figure class="foto-provisional">
+            <div class="foto-provisional-marco">
+              <img
+                src="img/Exposiciones/Exposicion27.jpg"
+                alt="El autor junto a sus obras"
+                class="img-clickeable"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+
+          <figure class="foto-provisional">
+            <div class="foto-provisional-marco">
+              <img src="img/Exposiciones/Exposicion28.jpg" alt="El autor junto a sus obras" class="img-clickeable"
+                loading="lazy" />
+            </div>
+          </figure>
+
+          <figure class="foto-provisional">
+            <div class="foto-provisional-marco">
+              <img
+                src="img/Exposiciones/Exposicion29.jpg"
+                alt="El autor junto a sus obras"
+                class="img-clickeable"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+
+          <figure class="foto-provisional">
+            <div class="foto-provisional-marco">
+              <img
+                src="img/Exposiciones/Exposicion30.jpg"
+                alt="El autor junto a sus obras"
+                class="img-clickeable"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+
+          <figure class="foto-provisional">
+            <div class="foto-provisional-marco">
+              <img
+                src="img/Exposiciones/Exposicion31.jpg"
+                alt="El autor junto a sus obras"
+                class="img-clickeable"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 2: RECORTES DE PRENSA Y REVISTAS -->
+      <section class="bloque-archivo">
+        <h2 class="titulo-archivo">Hemeroteca y Publicaciones</h2>
+        <p class="subtitulo-seccion">
+          Haz clic en cualquier recorte o revista para ampliarlo
+        </p>
+        <div id="prensa-contenedor" class="grid-hemeroteca">
+          <!-- JS inyectará los recortes de prensa -->
+        </div>
+      </section>
+    </main>
+
+    <!-- Reutilizamos el mismo Modal de toda la web -->
+    <div id="modal" class="modal">
+      <button id="btn-cerrar" class="boton-cerrar">×</button>
+      <img id="imagen-modal" src="" alt="Documento ampliado" />
+    </div>
+
+    <script type="module" src="exposiciones.js"></script>
+  </body>
+</html>
